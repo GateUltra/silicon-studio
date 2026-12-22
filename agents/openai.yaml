@@ -1,0 +1,4 @@
+interface:
+  display_name: "Silicon Studio"
+  short_description: "Build modular VLSI lessons, video and reusable assets"
+  default_prompt: "Use $silicon-studio to turn a VLSI module into a narrated lesson or export selected components in the coordinator design."

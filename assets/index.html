@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Interactive lesson</title><link rel="stylesheet" href="player.css"><link rel="stylesheet" href="skin.css">
+</head>
+<body>
+<main>
+<header>
+ <div class="identity"><span class="mark" aria-hidden="true"></span><b id="name"></b></div>
+ <div class="menus">
+ <label><span id="language"></span> <select id="voice"></select></label>
+ <label>CC <select id="cc"></select></label>
+ <label class="listen"><input type="checkbox" id="listen"><span id="listenLabel"></span></label>
+ </div>
+</header>
+<div class="work" id="work">
+ <div id="screen">
+ <canvas id="stage" width="1280" height="720"></canvas>
+ <div class="transport">
+  <input type="range" id="scrub" value="0" min="0" step="0.05">
+  <div class="row">
+   <button id="play" class="prime"></button><button id="back">↶ 10</button>
+   <output id="time"></output><select id="jump"></select>
+   <select id="rate" aria-label="Speed"><option>0.75×</option><option selected>1×</option><option>1.25×</option><option>1.5×</option><option>2×</option></select>
+   <button id="full" aria-label="Fullscreen">⛶</button>
+  </div>
+ </div>
+ </div>
+ <aside id="panel" hidden>
+  <div class="kicker" id="mode"></div><h1 id="taskTitle"></h1>
+  <div id="levels"></div>
+  <p id="prompt"></p><div id="inputs"></div>
+  <p id="message" role="status"></p>
+  <div id="actions"></div>
+ </aside>
+</div>
+<div class="bottom"><span id="caption" aria-live="off"></span><details><summary id="sourceLabel"></summary><div id="sources"></div></details></div>
+<audio id="audio" preload="metadata"></audio>
+<noscript>This interactive lesson requires JavaScript.</noscript>
+</main>
+<script src="data.js"></script><script src="clock.js"></script><script src="model.js"></script><script src="diagram.js"></script><script src="frame.js"></script><script src="player.js"></script>
+</body></html>

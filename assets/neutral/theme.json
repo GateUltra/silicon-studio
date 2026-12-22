@@ -1,0 +1,15 @@
+{
+  "bg": "#0a1722",
+  "surface": "#102332",
+  "panel": "#162e3e",
+  "ink": "#f2f8fc",
+  "muted": "#a1bdcd",
+  "grid": "#365160",
+  "line": "#517080",
+  "first": "#64b9ff",
+  "second": "#55dfb7",
+  "accent": "#ffd276",
+  "warn": "#ff8973",
+  "font": "\"Segoe UI\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", sans-serif",
+  "mono": "Consolas, \"DejaVu Sans Mono\", monospace"
+}
