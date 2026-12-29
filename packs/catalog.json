@@ -1,0 +1,61 @@
+{
+  "name": "Silicon Studio",
+  "version": "4.0.1",
+  "api": 1,
+  "packs": [
+    {
+      "id": "scientists",
+      "api": 1,
+      "version": "1.0.0",
+      "title": "Scientists",
+      "zh": "科学家",
+      "description": "16 位导师，独立来源与动作，按题目配对。",
+      "bytes": 7989575
+    },
+    {
+      "id": "voice",
+      "api": 1,
+      "version": "1.0.0",
+      "title": "Voice",
+      "zh": "配音",
+      "description": "五轨声部、专有名词读法和按镜头调整的节奏。",
+      "bytes": 1075
+    },
+    {
+      "id": "cinema",
+      "api": 1,
+      "version": "1.0.0",
+      "title": "Cinema",
+      "zh": "镜头",
+      "description": "真实参数入场、探针跟拍、芯片扫描与近景。",
+      "bytes": 3274
+    },
+    {
+      "id": "laboratory",
+      "api": 1,
+      "version": "1.0.0",
+      "title": "Laboratory",
+      "zh": "实验室",
+      "description": "扫描单个参数，固定基准、比较读数、应用或导出。",
+      "bytes": 5374
+    },
+    {
+      "id": "pedagogy",
+      "api": 1,
+      "version": "1.0.0",
+      "title": "Pedagogy",
+      "zh": "教学",
+      "description": "工程变更预测、全量复核与教师观察记录。",
+      "bytes": 6304
+    },
+    {
+      "id": "themes",
+      "api": 1,
+      "version": "1.0.1",
+      "title": "Themes",
+      "zh": "视觉",
+      "description": "工坊、蓝图、夜航，三种配色。",
+      "bytes": 2372
+    }
+  ]
+}

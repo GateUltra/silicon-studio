@@ -1,0 +1,12 @@
+{
+  "id": "cinema",
+  "api": 1,
+  "version": "1.0.0",
+  "title": "Cinema",
+  "zh": "镜头",
+  "description": "真实参数入场、探针跟拍、芯片扫描与近景。",
+  "bytes": 3274,
+  "files": {
+    "main.js": "7fee25a5ea58eae778e43dc8918cb510e7192ab6a6571e7bff9977134774e3b5"
+  }
+}

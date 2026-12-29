@@ -1,0 +1,15 @@
+{
+  "id": "pedagogy",
+  "api": 1,
+  "version": "1.0.0",
+  "title": "Pedagogy",
+  "zh": "教学",
+  "description": "工程变更预测、全量复核与教师观察记录。",
+  "bytes": 6304,
+  "files": {
+    "brief.md": "5fa9a336b3623cfea0763d35f2cf052d2139ee4898be386ac072c77fbc4de60c",
+    "main.css": "d0173a7ba5d43f741c38d3df20035bbdf56333c2daac18cddafd449a09610e53",
+    "main.js": "8a51828b0120c1113d74a6c1683fc08b0af0ce77340919d21e2e84148d2fc598",
+    "rubrics.json": "d7147c8d568754995ceb141e4fc3090a57de92f5e3dfc92744d391ffc4c99c64"
+  }
+}

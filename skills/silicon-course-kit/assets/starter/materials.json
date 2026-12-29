@@ -1,0 +1,53 @@
+{
+  "summary": [
+    "Calibrate two gauges.",
+    "校准两只表。"
+  ],
+  "objectives": [
+    [
+      "Read both values.",
+      "核对两项读数。"
+    ]
+  ],
+  "rules": [
+    [
+      "Match A=2 and B=3.",
+      "达到 A=2、B=3。"
+    ]
+  ],
+  "scope": [
+    "Calibration only.",
+    "仅供校准。"
+  ],
+  "algorithm": "pass = (A == 2 and B == 3)",
+  "slides": [
+    {
+      "beat": 1.3,
+      "title": [
+        "Target",
+        "目标"
+      ],
+      "formula": "A = 2",
+      "detail": [
+        "Read A first.",
+        "先读 A。"
+      ]
+    },
+    {
+      "beat": 3.2,
+      "title": [
+        "Verify",
+        "验收"
+      ],
+      "formula": "A + B = 5",
+      "detail": [
+        "A sum cannot certify either reading.",
+        "仅凭和无法验收。"
+      ]
+    }
+  ],
+  "drag": [
+    268,
+    106
+  ]
+}

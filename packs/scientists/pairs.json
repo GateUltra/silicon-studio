@@ -1,0 +1,65 @@
+[
+  {
+    "pattern": "drc|enclos|包围|对准",
+    "team": [
+      "last",
+      "hoerni"
+    ]
+  },
+  {
+    "pattern": "pattern|marker|违规标记|匹配",
+    "team": [
+      "flowers",
+      "conway"
+    ]
+  },
+  {
+    "pattern": "lvs|schematic|netlist|原理图|网表",
+    "team": [
+      "shannon",
+      "maxwell"
+    ]
+  },
+  {
+    "pattern": "clock|skew|cts|时钟|偏斜",
+    "team": [
+      "harrison",
+      "faraday"
+    ]
+  },
+  {
+    "pattern": "buffer|delay|timing|slew|时延|延迟|时序",
+    "team": [
+      "heaviside",
+      "kelvin"
+    ]
+  },
+  {
+    "pattern": "via|detail.*rout|通孔|详细布线",
+    "team": [
+      "descartes",
+      "whitworth"
+    ]
+  },
+  {
+    "pattern": "rout|partition|cut|graph|channel|割|划分|路径|布线|通道|拥塞",
+    "team": [
+      "euler",
+      "brunel"
+    ]
+  },
+  {
+    "pattern": "layout|floorplan|placement|compact|压缩|规划|布局",
+    "team": [
+      "noyce",
+      "dummer"
+    ]
+  },
+  {
+    "pattern": ".",
+    "team": [
+      "shannon",
+      "conway"
+    ]
+  }
+]

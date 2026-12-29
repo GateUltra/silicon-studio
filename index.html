@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Silicon Studio · 课程装配台</title>
+<link rel="icon" href="skills/silicon-course-kit/assets/player/mark.svg"><link rel="stylesheet" href="tools/workspace.css">
+<script src="packs/catalog.js"></script><script src="tools/workspace.js" defer></script></head>
+<body>
+<header><nav><a class="brand" href="#top"><img src="skills/silicon-course-kit/assets/player/mark.svg" alt="">Silicon Studio</a>
+<div class="tabs"><a href="#top">课程装配</a><a href="#people">导师图鉴</a></div><small class="status"><i></i> LOCAL &nbsp; / &nbsp; 4.0.1</small></nav></header>
+<main id="top">
+<div class="headline"><div><label class="eyebrow">COURSE KIT &nbsp; / &nbsp; 01</label><h1>课程装配台</h1><p>先试试如何让两路时钟同时到达，再为自己的课选择导师、镜头和实验工具。</p></div>
+<div id="tier" class="seg"><button data-tier="lite">Lite</button><button data-tier="studio">Studio</button><button data-tier="signature">Signature</button></div></div>
+<section class="topgrid">
+<div class="left">
+<article class="screen">
+<div class="bar"><span><small>FIG. 01</small> 让两路时钟同时到达</span><button id="restart">↺ 重置</button></div>
+<div class="display">
+<svg viewBox="0 0 664 318" role="img" aria-label="时钟两条延时支路"><defs>
+<pattern id="graph" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0V23" stroke="#84e1c5" opacity=".15" fill="none"/></pattern>
+<pattern id="pads" width="21" height="20" patternUnits="userSpaceOnUse"><rect width="12" height="14" x="4" y="2" fill="#ddab53" rx="2"/></pattern>
+<radialGradient id="f"><stop stop-color="#fff6bf"/><stop offset=".22" stop-color="#ffd573"/><stop offset="1" stop-color="#ffcc64" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="628" height="294" x="18" y="13" fill="url(#pads)" rx="19"/>
+<rect x="12" y="24" width="640" height="272" rx="17" class="board" stroke="#082520" stroke-width="3"/>
+<rect x="20" y="32" width="624" height="256" rx="12" fill="url(#graph)" stroke="#7dbca6" stroke-width=".9"/>
+<g id="wires"></g>
+<g fill="#c0e4d3" font-size="12" font-family="mono"><text x="40" y="59">CLK / 02</text><text x="625" y="168" text-anchor="end">Δt · ps</text></g>
+<g id="runner"></g><g id="blocks"></g>
+</svg>
+<div class="readout"><strong id="current">偏斜 4 ps</strong><label for="tune">A 路延时</label><input id="tune" type="range" min="0" max="8" step="1" value="0" aria-label="A 路附加延时"><b id="steps">+ 0 ps</b></div>
+</div>
+<div class="coach"><div><b id="name"></b><p id="advice" aria-live="polite"></p></div><a id="guide" class="bust" href="#people" aria-label="选择导师"></a></div>
+<div class="play"><button id="swap">切换导师 ⇄</button><span id="voices"></span><button id="pause">Ⅱ 暂停</button></div>
+</article>
+<div class="styles"><label>视觉主题<select id="theme"><option value="atelier">复古工坊</option><option value="blueprint">制图蓝</option><option value="nocturne">夜航</option></select></label><label>镜头运动<select id="motion"><option value="optics">探针跟拍</option><option value="atlas">近景扫描</option><option value="quiet">克制</option></select></label><button id="advanced">查看配置</button></div>
+</div>
+<aside>
+<div class="sum"><h2>可选资料包</h2><span id="amount"></span></div>
+<div id="packs"></div>
+<div class="footer"><button id="save">下载 studio.json <span>↓</span></button><button id="help">使用方法</button></div>
+<small id="explain"></small>
+</aside></section>
+<section id="people">
+<div class="headline"><div><label class="eyebrow">FACULTY &nbsp; / &nbsp; 02</label><h2>导师图鉴</h2><p>默认按课题自动配对。选一个席位，再点下方人物，可指定两位不同的导师。</p></div><button id="auto">恢复自动配对</button></div>
+<div class="seats"><button id="host"></button><button id="guest"></button><span id="tip" role="status"></span></div>
+<div id="gallery"></div>
+</section>
+<footer>Silicon Studio · 4.0.1　<a href="README.md">说明文档</a>　<a href="skills/silicon-course-kit/SKILL.md">Silicon Course Kit</a></footer>
+</main><dialog id="detail"><button id="close">关闭 ×</button><article></article></dialog>
+</body></html>

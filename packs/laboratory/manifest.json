@@ -1,0 +1,13 @@
+{
+  "id": "laboratory",
+  "api": 1,
+  "version": "1.0.0",
+  "title": "Laboratory",
+  "zh": "实验室",
+  "description": "扫描单个参数，固定基准、比较读数、应用或导出。",
+  "bytes": 5374,
+  "files": {
+    "main.css": "021a3f7148175dd023bcca34fe0197e3ae6b5287906c8f185bc2fe0e5f209def",
+    "main.js": "4e04c143e05d3085349167849670eb25d0417b76bd581bc1ddb06c6acb7b19ed"
+  }
+}

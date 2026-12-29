@@ -1,0 +1,129 @@
+[
+  {
+    "type": "concept",
+    "id": "sample-0",
+    "beat": 0,
+    "ask": [
+      "Which reading has target 2?",
+      "哪一项目标为 2？"
+    ],
+    "answer": 0,
+    "why": [
+      "A targets 2.",
+      "A 的目标是 2。"
+    ],
+    "choices": [
+      [
+        "A",
+        "A"
+      ],
+      [
+        "B",
+        "B"
+      ]
+    ]
+  },
+  {
+    "type": "calculate",
+    "id": "sample-1",
+    "beat": 1,
+    "ask": [
+      "Sum of targets?",
+      "目标和是多少？"
+    ],
+    "answer": 5,
+    "why": [
+      "2 + 3 = 5",
+      "2 + 3 = 5"
+    ]
+  },
+  {
+    "type": "predict",
+    "id": "sample-2",
+    "beat": 2,
+    "ask": [
+      "From 1 to 2 takes how many steps?",
+      "从 1 到 2 要几步？"
+    ],
+    "answer": 1,
+    "why": [
+      "2 − 1 = 1",
+      "2 − 1 = 1"
+    ]
+  },
+  {
+    "type": "debug",
+    "id": "sample-3",
+    "beat": 3,
+    "ask": [
+      "With (2,2), which needs change?",
+      "(2,2) 中哪项需要改变？"
+    ],
+    "answer": 1,
+    "why": [
+      "B must reach 3.",
+      "B 需要达到 3。"
+    ],
+    "choices": [
+      [
+        "A",
+        "A"
+      ],
+      [
+        "B",
+        "B"
+      ]
+    ]
+  },
+  {
+    "type": "operate",
+    "id": "sample-4",
+    "beat": 3,
+    "ask": [
+      "Set both targets.",
+      "设置两个目标。"
+    ],
+    "answer": {
+      "model": "part0",
+      "solution": {
+        "A": 2,
+        "B": 3
+      }
+    },
+    "why": [
+      "A=2, B=3",
+      "A=2，B=3"
+    ]
+  },
+  {
+    "type": "engineering",
+    "id": "sample-5",
+    "beat": 3,
+    "ask": [
+      "Which checks matter? Select all.",
+      "需要哪些检查？多选。"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "why": [
+      "Both A and B are required.",
+      "A 和 B 都要合格。"
+    ],
+    "choices": [
+      [
+        "A",
+        "A"
+      ],
+      [
+        "B",
+        "B"
+      ],
+      [
+        "C",
+        "C"
+      ]
+    ]
+  }
+]

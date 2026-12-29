@@ -1,0 +1,4 @@
+body.signature{--pine:#0a3e34;--ink:#133b32;--paper:#fffdf4;--line:#b9d0bb;--green:#12634a;--mint:#dceede;--gold:#f8c166;background:radial-gradient(ellipse at 12% 20%,#f5ebcf64,transparent 61%),#f7f5e9}
+body.signature #player .bar{background:#103e35;color:#fffbee}body.signature #player .bar button{color:#123f33;background:#fff6dc;border-color:#d8dbbd}body.signature #player .bar :is(.fig,h2){color:#fff4ce}body.signature #player{box-shadow:0 10px 26px #103b3214}body.signature #player .mentor{background:linear-gradient(104deg,#fffbec 60%,#e2f1da);border-top:2px solid #be8c38}body.signature #portrait{background:#deefd7}
+
+body.signature #player .bar button:hover{background:#ffebaf;color:#17352c}body.signature #player .bar :is(#wide,#browse){color:#193d33;background:#fffbef}

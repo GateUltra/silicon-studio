@@ -1,0 +1,14 @@
+node_modules/
+__pycache__/
+*.py[cod]
+*.log
+.env
+.venv/
+.studio-film/
+.studio-speech/
+/runtime/
+/input/
+/my-course/
+/studio.json
+.DS_Store
+Thumbs.db

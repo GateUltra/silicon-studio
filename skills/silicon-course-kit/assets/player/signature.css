@@ -1,0 +1,56 @@
+/* Keep the art and its evidence on one optical axis. */
+#view{touch-action:none}
+#compass:not([hidden]){display:flex;align-items:center;justify-content:center;gap:12px;padding:6px 15px;color:#244f42;background:#ecf4e4;font-size:14px;line-height:1.45}
+#compass .coachMore{flex-shrink:0;display:flex;align-items:center;gap:6px;background:#fff4d1;border:1px solid #d1a759;padding:7px 11px;border-radius:12px}
+.step{display:inline-flex;align-items:center;gap:6px;font:600 13px mono}
+#tools .step button{min-width:32px;font-size:17px;padding:4px}
+#view text{pointer-events:none}
+#tools strong{color:#1c664e}
+#tools{max-width:100%}
+#liveChecks:empty{display:none}
+#cc{overflow-wrap:anywhere}
+#end h2{font-size:clamp(23px,2.8vw,41px);line-height:1.07}
+@media(max-width:660px),(max-height:520px){#compass:not([hidden]){font-size:12px;gap:5px;padding:5px 9px}#tools .step{gap:3px}#tools .step button{min-width:31px;min-height:31px}#end h2{font-size:22px}}
+@media(orientation:portrait) and (max-width:600px){#tools:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px}#workTray{max-height:40dvh;overflow-y:auto}}
+#field{position:relative}
+#cover:not([hidden]){position:absolute;inset:0;z-index:4;display:grid;align-items:center;background:linear-gradient(90deg,#052923ed,#103e3488 39%,transparent 73%),url(backdrop.png) center center/cover no-repeat;color:#fffae7}
+#cover>div{padding-left:6.5%;max-width:51%}
+#cover strong{display:block;font:400 clamp(32px,4.5vw,76px)/.98 display,Georgia,serif;letter-spacing:-.018em;margin:14px 0 28px}
+#cover small{font:600 13px mono;letter-spacing:.15em;color:#ffcd75}
+#cover button{background:#ffca6d;color:#113c32;border:0;font-size:15px;font-weight:700;display:inline-flex;align-items:center;gap:8px;padding:10px 19px;border-radius:28px}
+@media(max-width:700px),(max-height:490px){#cover strong{margin:5px 0 12px;font-size:clamp(22px,5.8vw,38px)}#cover button{font-size:13px;padding:8px 12px}#cover small{font-size:10px}}
+@media(min-width:1040px) and (min-height:665px){
+ body.reviewDesk{background:#0d302b}
+ .reviewDesk header{background:#fdfbf1}
+ .reviewDesk main.wrap{max-width:1660px;width:96%;padding-top:18px}
+ .reviewDesk .intro,.reviewDesk footer{display:none}
+ .reviewDesk .columns{grid-template-columns:minmax(0,1fr) clamp(308px,25vw,380px);gap:15px}
+ .reviewDesk .player,.reviewDesk .paper{border-radius:9px}
+ .reviewDesk .player .bar{padding:9px 17px;background:#eaf2e5;border-bottom:1px solid #bfd2c2}
+ .reviewDesk #field{background:#f5f7ed}
+ .reviewDesk #tools{padding:9px}
+ .reviewDesk #links button{background:#e5f3df}
+ .reviewDesk #view{max-height:52vh}
+ .reviewDesk #compass{max-width:100%;padding:6px 12px}
+}
+#courseNav:not([hidden]){display:flex;gap:22px;align-items:center;margin-left:auto;padding-right:22px;font:600 14px sans}
+#courseNav a{text-decoration:none;color:#205247}#courseNav a:hover{text-decoration:underline}
+@media(max-width:700px){#courseNav:not([hidden]){gap:10px;font-size:13px;padding-right:9px}#courseNav a:nth-child(2),#courseNav a:nth-child(3){display:none}}
+@media(max-width:400px){#courseNav a:first-child{display:none}}
+
+#instruction{white-space:pre-line;text-wrap:pretty;max-width:96%;overflow-wrap:anywhere}.player.active #instruction:not([hidden]){background:#f3f6e9;border-radius:6px;padding:6px 12px;margin:0 auto 4px}.player.film #instruction:not([hidden]){background:#fff3d3;padding:6px;line-height:1.35}.checkline b{overflow-wrap:anywhere}#compass span{min-width:0;overflow-wrap:anywhere}
+
+.trialEstimate{display:block;margin-top:4px;font-size:13px;color:#165641;line-height:1.5}
+.lastTrial{font-size:12px;color:#386255;line-height:1.5;padding-bottom:6px;text-align:center;font-weight:700}
+.dataFacts{white-space:pre-wrap;line-height:1.7;padding:12px;background:#edf5e6;border-radius:10px}
+.dataGrid{max-width:100%;overflow:auto;margin-top:12px}
+.dataGrid table{width:100%;border-collapse:collapse;font:600 13px/1.5 var(--sans,system-ui)}
+.dataGrid th,.dataGrid td{border-bottom:1px solid #d3e0ce;padding:7px;text-align:center}
+.dataGrid tr.present{background:#fff1ca}
+
+#personDialog #bio:has(.dataGrid){padding:18px clamp(14px,4vw,24px) 23px}
+#bio:has(.dataGrid) #personName{margin:0 34px 14px 0;font-size:23px}
+#bio .dataGrid{border-radius:8px;border:1px solid #d2dfd2}
+.dataGrid th{white-space:normal}
+.dataGrid tr:first-child th{background:#e2efe4;color:#174c41}
+.dataGrid td{font-variant-numeric:tabular-nums}

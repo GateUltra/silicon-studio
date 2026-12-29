@@ -1,0 +1,12 @@
+{
+  "name": "silicon-course-kit",
+  "version": "4.0.1",
+  "private": true,
+  "description": "Local authoring and QA dependencies. The generated lessons run offline.",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "playwright": "1.62.1"
+  }
+}

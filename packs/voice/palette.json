@@ -1,0 +1,68 @@
+{
+  "speakers": {
+    "harrison": 26,
+    "faraday": 24,
+    "heaviside": 25,
+    "kelvin": 26,
+    "euler": 26,
+    "brunel": 24,
+    "descartes": 16,
+    "whitworth": 26,
+    "noyce": 16,
+    "dummer": 26,
+    "flowers": 26,
+    "conway": 3,
+    "last": 16,
+    "hoerni": 26,
+    "shannon": 16,
+    "maxwell": 26,
+    "evan": 16,
+    "ada": 21
+  },
+  "tracks": {
+    "us": [
+      16,
+      13,
+      3
+    ],
+    "gb": [
+      26,
+      24,
+      21
+    ],
+    "ind": [
+      33,
+      34,
+      31
+    ],
+    "zh": [
+      58,
+      59,
+      6
+    ]
+  },
+  "pace": {
+    "live": 1.1,
+    "trace": 1.075,
+    "probe": 1.055,
+    "compare": 1.045,
+    "stop": 1.03,
+    "default": 1.08,
+    "coach": 1.07
+  },
+  "pronounce": {
+    "VLSI": "V L S I",
+    "EDA": "E D A",
+    "CMOS": "C moss",
+    "GDSII": "G D S two",
+    "DRC": "D R C",
+    "LVS": "L V S",
+    "MOSFET": "M O S F E T",
+    "重算": "重新计算",
+    "重排": "重新排列",
+    "重画": "重新绘制",
+    "重试": "再试一次",
+    "行距": "两行间距",
+    "长边": "较长的边"
+  }
+}

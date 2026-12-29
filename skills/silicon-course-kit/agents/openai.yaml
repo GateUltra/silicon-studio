@@ -1,0 +1,4 @@
+interface:
+  display_name: "Silicon Course Kit"
+  short_description: "把芯片算法制作成可重建的双语视频、教学讲义、实验与题库，离线交付并复查"
+  default_prompt: "用 $silicon-course-kit 根据当前 input 制作完整双语互动课，优先用内置快速流程和本机离线配音，实测后交付。"

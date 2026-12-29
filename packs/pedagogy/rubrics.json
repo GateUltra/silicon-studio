@@ -1,0 +1,21 @@
+{
+  "before": [
+    "先让学生指出什么可以改、什么不能改，再打开数据表。确认每个量纲、基准和不等号。",
+    "Ask for a prediction before the first drag. Show one failing measurement and the smallest rule change that would reverse the decision."
+  ],
+  "levels": [
+    [
+      "先单独估算一项，再核对屏幕实测。记录一次误判及原因。"
+    ],
+    [
+      "在 A、B 两种状态中，哪些约束变宽，哪些变紧？保留两份不同的读数。"
+    ],
+    [
+      "使用变更复核，锁住一项参数，预测剩余方案是否还可行。先做判断再看穷举证据。"
+    ]
+  ],
+  "after": [
+    "结课时请学生区分规则可行与全局最优。记录出现误解的题号和下一版要改的动作。",
+    "Record which observation changed the prediction and test it with a second, unseen specification."
+  ]
+}

@@ -1,0 +1,553 @@
+{
+  "id": "new-workshop",
+  "code": "LAB 00",
+  "tag": [
+    "Engineering / Lesson 00",
+    "工程 / 第 00 课"
+  ],
+  "title": [
+    "Calibration bench",
+    "校准台"
+  ],
+  "hard": [
+    "Review lab",
+    "复核工坊"
+  ],
+  "outro": {
+    "title": [
+      "Two checks",
+      "两项检查"
+    ],
+    "from": "A",
+    "to": "B",
+    "invite": [
+      "Try three new setups.",
+      "试试三组新参数。"
+    ]
+  },
+  "chapters": [
+    {
+      "at": 0,
+      "title": [
+        "Measure",
+        "测量"
+      ]
+    },
+    {
+      "at": 2,
+      "title": [
+        "Verify",
+        "验证"
+      ]
+    }
+  ],
+  "mentors": [
+    {
+      "name": [
+        "Designer",
+        "设计师"
+      ],
+      "role": [
+        "Design",
+        "设计"
+      ],
+      "years": "",
+      "field": [
+        "Teaching role",
+        "教学角色"
+      ],
+      "brief": [
+        "Guide 1",
+        "导师 1"
+      ],
+      "history": [
+        "Replace with verified biography.",
+        "待填写有出处的生平。"
+      ],
+      "lesson": [
+        "Explain a measured quantity.",
+        "解释实测量。"
+      ],
+      "sources": []
+    },
+    {
+      "name": [
+        "Reviewer",
+        "复核员"
+      ],
+      "role": [
+        "Review",
+        "复核"
+      ],
+      "years": "",
+      "field": [
+        "Teaching role",
+        "教学角色"
+      ],
+      "brief": [
+        "Guide 2",
+        "导师 2"
+      ],
+      "history": [
+        "Replace with verified biography.",
+        "待填写有出处的生平。"
+      ],
+      "lesson": [
+        "Explain a measured quantity.",
+        "解释实测量。"
+      ],
+      "sources": []
+    }
+  ],
+  "gates": [
+    {
+      "id": "part0",
+      "vars": {
+        "A": [
+          0,
+          9,
+          1
+        ],
+        "B": [
+          0,
+          9,
+          2
+        ]
+      },
+      "prompt": "ask0",
+      "ok": "ok0",
+      "retry": "retry0",
+      "hints": [
+        "hint0",
+        "detail0"
+      ],
+      "title": [
+        "Calibration 01",
+        "校准 01"
+      ],
+      "goal": [
+        "Adjust A and B to match the gauges.",
+        "调节 A 和 B，使它们达到刻度要求。"
+      ],
+      "at": 1,
+      "target": {
+        "A": 2,
+        "B": 3
+      }
+    }
+  ],
+  "practice": [
+    {
+      "id": "part1",
+      "vars": {
+        "A": [
+          0,
+          9,
+          1
+        ],
+        "B": [
+          0,
+          9,
+          2
+        ]
+      },
+      "prompt": "ask1",
+      "ok": "ok1",
+      "retry": "retry1",
+      "hints": [
+        "hint1",
+        "detail1"
+      ],
+      "title": [
+        "Calibration 02",
+        "校准 02"
+      ],
+      "goal": [
+        "Adjust A and B to match the gauges.",
+        "调节 A 和 B，使它们达到刻度要求。"
+      ],
+      "target": {
+        "A": 3,
+        "B": 4
+      }
+    }
+  ],
+  "levels": [
+    {
+      "id": "part2",
+      "vars": {
+        "A": [
+          0,
+          9,
+          1
+        ],
+        "B": [
+          0,
+          9,
+          2
+        ]
+      },
+      "prompt": "ask2",
+      "ok": "ok2",
+      "retry": "retry2",
+      "hints": [
+        "hint2",
+        "detail2"
+      ],
+      "title": [
+        "Calibration 03",
+        "校准 03"
+      ],
+      "goal": [
+        "Adjust A and B to match the gauges.",
+        "调节 A 和 B，使它们达到刻度要求。"
+      ],
+      "target": {
+        "A": 4,
+        "B": 5
+      }
+    },
+    {
+      "id": "part3",
+      "vars": {
+        "A": [
+          0,
+          9,
+          1
+        ],
+        "B": [
+          0,
+          9,
+          2
+        ]
+      },
+      "prompt": "ask3",
+      "ok": "ok3",
+      "retry": "retry3",
+      "hints": [
+        "hint3",
+        "detail3"
+      ],
+      "title": [
+        "Calibration 04",
+        "校准 04"
+      ],
+      "goal": [
+        "Adjust A and B to match the gauges.",
+        "调节 A 和 B，使它们达到刻度要求。"
+      ],
+      "target": {
+        "A": 5,
+        "B": 6
+      }
+    },
+    {
+      "id": "part4",
+      "vars": {
+        "A": [
+          0,
+          9,
+          1
+        ],
+        "B": [
+          0,
+          9,
+          2
+        ]
+      },
+      "prompt": "ask4",
+      "ok": "ok4",
+      "retry": "retry4",
+      "hints": [
+        "hint4",
+        "detail4"
+      ],
+      "title": [
+        "Calibration 05",
+        "校准 05"
+      ],
+      "goal": [
+        "Adjust A and B to match the gauges.",
+        "调节 A 和 B，使它们达到刻度要求。"
+      ],
+      "target": {
+        "A": 6,
+        "B": 7
+      },
+      "stakes": [
+        "Joint constraints",
+        "联合约束"
+      ]
+    }
+  ],
+  "version": "1",
+  "starter": true,
+  "stopLead": 0.25,
+  "tracks": {},
+  "replies": {
+    "ask0": {
+      "s": 0,
+      "lines": [
+        "Match both readings.",
+        "请调整两项读数。"
+      ]
+    },
+    "ok0": {
+      "s": 1,
+      "lines": [
+        "Both match. The check passes.",
+        "读数吻合，验收通过。"
+      ]
+    },
+    "retry0": {
+      "s": 1,
+      "lines": [
+        "Compare each reading with its target.",
+        "逐一检查读数与目标。"
+      ]
+    },
+    "hint0": {
+      "s": 1,
+      "lines": [
+        "Try the upper handle first.",
+        "先移动上方把手。"
+      ]
+    },
+    "detail0": {
+      "s": 1,
+      "lines": [
+        "A needs 2, B needs 3.",
+        "A 应为 2，B 应为 3。"
+      ]
+    },
+    "ask1": {
+      "s": 0,
+      "lines": [
+        "Match both readings.",
+        "请调整两项读数。"
+      ]
+    },
+    "ok1": {
+      "s": 1,
+      "lines": [
+        "Both match. The check passes.",
+        "读数吻合，验收通过。"
+      ]
+    },
+    "retry1": {
+      "s": 1,
+      "lines": [
+        "Compare each reading with its target.",
+        "逐一检查读数与目标。"
+      ]
+    },
+    "hint1": {
+      "s": 1,
+      "lines": [
+        "Try the upper handle first.",
+        "先移动上方把手。"
+      ]
+    },
+    "detail1": {
+      "s": 1,
+      "lines": [
+        "A needs 3, B needs 4.",
+        "A 应为 3，B 应为 4。"
+      ]
+    },
+    "ask2": {
+      "s": 0,
+      "lines": [
+        "Match both readings.",
+        "请调整两项读数。"
+      ]
+    },
+    "ok2": {
+      "s": 1,
+      "lines": [
+        "Both match. The check passes.",
+        "读数吻合，验收通过。"
+      ]
+    },
+    "retry2": {
+      "s": 1,
+      "lines": [
+        "Compare each reading with its target.",
+        "逐一检查读数与目标。"
+      ]
+    },
+    "hint2": {
+      "s": 1,
+      "lines": [
+        "Try the upper handle first.",
+        "先移动上方把手。"
+      ]
+    },
+    "detail2": {
+      "s": 1,
+      "lines": [
+        "A needs 4, B needs 5.",
+        "A 应为 4，B 应为 5。"
+      ]
+    },
+    "ask3": {
+      "s": 0,
+      "lines": [
+        "Match both readings.",
+        "请调整两项读数。"
+      ]
+    },
+    "ok3": {
+      "s": 1,
+      "lines": [
+        "Both match. The check passes.",
+        "读数吻合，验收通过。"
+      ]
+    },
+    "retry3": {
+      "s": 1,
+      "lines": [
+        "Compare each reading with its target.",
+        "逐一检查读数与目标。"
+      ]
+    },
+    "hint3": {
+      "s": 1,
+      "lines": [
+        "Try the upper handle first.",
+        "先移动上方把手。"
+      ]
+    },
+    "detail3": {
+      "s": 1,
+      "lines": [
+        "A needs 5, B needs 6.",
+        "A 应为 5，B 应为 6。"
+      ]
+    },
+    "ask4": {
+      "s": 0,
+      "lines": [
+        "Match both readings.",
+        "请调整两项读数。"
+      ]
+    },
+    "ok4": {
+      "s": 1,
+      "lines": [
+        "Both match. The check passes.",
+        "读数吻合，验收通过。"
+      ]
+    },
+    "retry4": {
+      "s": 1,
+      "lines": [
+        "Compare each reading with its target.",
+        "逐一检查读数与目标。"
+      ]
+    },
+    "hint4": {
+      "s": 1,
+      "lines": [
+        "Try the upper handle first.",
+        "先移动上方把手。"
+      ]
+    },
+    "detail4": {
+      "s": 1,
+      "lines": [
+        "A needs 6, B needs 7.",
+        "A 应为 6，B 应为 7。"
+      ]
+    }
+  },
+  "book": [
+    {
+      "lines": [
+        "What does the first gauge measure?",
+        "第一只表测量什么？"
+      ],
+      "pose": 0,
+      "s": 0,
+      "title": [
+        "Measure",
+        "测量"
+      ],
+      "model": "part0",
+      "values": {},
+      "shot": {
+        "type": "wafer"
+      }
+    },
+    {
+      "lines": [
+        "Move the two handles until both readings match.",
+        "请移动两个把手，让读数达到要求。"
+      ],
+      "pose": 1,
+      "s": 0,
+      "title": [
+        "Measure",
+        "测量"
+      ],
+      "model": "part0",
+      "values": {}
+    },
+    {
+      "lines": [
+        "Check each reading independently.",
+        "分别核对两个读数。"
+      ],
+      "pose": 2,
+      "s": 1,
+      "title": [
+        "Verify",
+        "验证"
+      ],
+      "model": "part0",
+      "values": {
+        "A": 2,
+        "B": 3
+      }
+    },
+    {
+      "lines": [
+        "The two readings now agree with the targets.",
+        "两个读数都符合要求了。"
+      ],
+      "pose": 3,
+      "s": 1,
+      "title": [
+        "Verify",
+        "验证"
+      ],
+      "model": "part0",
+      "values": {
+        "A": 2,
+        "B": 3
+      }
+    }
+  ],
+  "voices": {
+    "cast": [
+      "en-US-speaker-A",
+      "en-GB-speaker-B"
+    ],
+    "zh": [
+      "zh-CN-speaker-A",
+      "zh-CN-speaker-B"
+    ],
+    "gb": [
+      "en-GB-speaker-A",
+      "en-GB-speaker-B"
+    ],
+    "us": [
+      "en-US-speaker-A",
+      "en-US-speaker-B"
+    ],
+    "ind": [
+      "en-IN-speaker-A",
+      "en-IN-speaker-B"
+    ]
+  }
+}

@@ -1,0 +1,233 @@
+/* Phone edition. Keep the lesson, captions and the real controls in one DOM. */
+#field,#workTray,.words{min-width:0}
+#field .surface{overflow:hidden}
+#field #view{transform-origin:0 0}
+#player:is(.lobby,.mission) :is(#field,#workTray),#player.folded #workTray{display:none}
+#player.bench #field :is(.surface,#view){touch-action:none;overflow:hidden;-webkit-touch-callout:none;overscroll-behavior:none}
+#field .panning #view,#field .panning #view *{cursor:move}
+#mapTools{display:flex;align-items:center;gap:4px;padding:5px 8px;background:#f0f4e9;border-block:1px solid #dae4d6;flex-shrink:0}
+#mapTools button,#browse,#closeDrawer,#revealUI{min-width:40px;height:40px;justify-content:center;border:1px solid #c9dbce;background:#fffef7;color:#154c3f;border-radius:10px;padding:0 8px;gap:5px;font-size:13px;font-weight:650;white-space:nowrap}
+#mapTools #fitMap{font:600 12px mono;min-width:54px;padding:0 5px}
+#mapTools button:disabled{opacity:.46}
+#mapTools #moveMap[aria-pressed=true],#mapTools #foldTray[aria-expanded=false]{background:#155843;border-color:#155843;color:white}
+#mapTools #foldTray{margin-inline-start:auto;border-color:#dab571;background:#ffedc6;color:#573d0c}
+#revealUI{position:absolute;top:max(8px,env(safe-area-inset-top));right:max(8px,env(safe-area-inset-right));z-index:2;opacity:.77}
+#courseDrawer{margin:0 0 0 auto;inset:0 0 0 auto;width:min(430px,96vw);max-width:none;height:100vh;height:100dvh;max-height:100dvh;border:0;border-radius:16px 0 0 16px;background:#f9f8ee;color:var(--pine);overflow:auto;overscroll-behavior:contain;padding:0 max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) 12px}
+.drawerBar,#drawerPrefs{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-block:10px}
+.drawerBar{position:sticky;top:0;background:#f9f8ee;border-bottom:1px solid var(--line);padding-top:max(7px,env(safe-area-inset-top));z-index:3}
+#drawerBody aside{display:block;position:static;width:100%;max-height:none}
+#drawerBody #sidebar{max-height:none}
+#drawerPrefs .toggle{margin:0;width:auto}
+body:has(dialog[open]){overflow:hidden}
+#player.bench #tools .padTabs{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:4px;padding:3px;background:#e7eee3;border-radius:12px}
+#player.bench #tools .padTabs button{background:transparent;border:1px solid transparent;justify-content:center;color:#386253;font-weight:650;min-height:40px;gap:5px}
+#player.bench #tools .padTabs button[aria-pressed=true]{border-color:var(--pine);background:var(--pine);color:#fffcef;box-shadow:0 2px 4px #0b493425}
+#player.bench #tools .padTabs button[aria-pressed=true] svg{color:#ffcd6b}
+#player.bench #tools{padding:5px 10px 10px;gap:6px}
+#player.bench #tools button,#player.bench .coachMore{min-height:42px;min-width:40px;padding:6px 10px;justify-content:center;line-height:1.22;height:auto;font-size:13px}
+#player.bench #liveChecks{display:flex;gap:3px 12px;font-size:12px;padding:6px 9px}
+#player.bench #instruction{font-size:13px;line-height:1.45;padding:4px 12px}
+#player.bench #compass{margin:4px 10px;gap:6px}
+#player.bench #compass .reading{min-width:0;font-size:13px;line-height:1.4}
+#player.bench .reading .wireAdvice{font-size:13px}
+#player.bench .coachMore{flex-shrink:0}
+#player.bench .reading>span{white-space:normal}
+#player.bench #meter{display:flex;justify-content:center;align-items:center;font-size:12px;line-height:1.4;padding:3px 8px;gap:3px 12px;flex-wrap:wrap;color:var(--pine)}
+@media(min-width:651px){html:not(.immersive) #player.bench #meter{display:none}}
+@media(max-width:980px),(max-width:1180px) and (max-height:550px){
+ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+ button,.toggle{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+ button:active:not(:disabled){filter:brightness(.91)}
+ .languages button,.toggle,nav button,#menu button,#links button,aside button:not(.thumbnail){min-height:42px}
+ .toggle input{flex:none;width:38px;height:21px}
+ #player .bar{gap:6px;padding:6px 9px;min-height:52px}
+ #player .bar button{min-height:40px;min-width:40px;justify-content:center}
+ #player .bar #wide,#player .bar #browse{width:41px;flex:none}
+ #player .bar h2{min-width:0;line-height:1.17;overflow-wrap:anywhere}
+ #player #transport button{min-width:40px;min-height:40px;justify-content:center}
+ #player #transport #play{width:42px;height:42px}
+ #player #menu{bottom:52px;max-height:calc(100% - 68px);overscroll-behavior:contain}
+ #player .scrub{min-width:0;height:40px}
+ #player #progress{height:38px;background:linear-gradient(to right,var(--gold) var(--v,0%),#477161 var(--v,0%)) center/100% 6px no-repeat;touch-action:pan-y}
+ #player #progress::-webkit-slider-thumb{width:18px;height:18px}
+ #player #progress::-moz-range-thumb{width:18px;height:18px;background:var(--gold);border-radius:100%}
+ #player #end .shotControls button,#player #landing .shotControls button{height:40px;min-width:40px}
+ #personDialog{max-height:calc(100dvh - 20px);overflow:auto;overscroll-behavior:contain}
+ #personDialog #close{min-width:42px;min-height:42px}
+ #player #end .afterLinks button{min-height:42px}
+}
+@media(max-width:650px){
+ .wrap{width:calc(100% - 20px);max-width:100%}
+ .mast{height:60px}
+ .intro{gap:6px;margin:9px 0 12px}
+ .intro .toggle{min-height:35px}
+ #player .bar{gap:4px;padding:4px 6px}
+ #player .bar h2{font-size:14px}
+ #player #transport{grid-template-columns:42px 40px 1fr 40px 42px 40px auto;padding:2px 8px 6px;gap:0 3px}
+ #player .mentor{min-height:94px;padding:8px 10px}
+ #player .mentor.captionless{min-height:0}
+ #player #cc{font-size:15px;line-height:1.4;min-height:2.8em;margin-top:4px}
+ #player .surface,#player #view{min-height:0}
+ #player .surface:not(:has(#movie:not([hidden]))){aspect-ratio:auto}
+ #player.bench #field .surface,#player.bench #field #view{min-height:186px;max-height:none}
+ #player.bench #field .surface{display:block}
+ #player.bench #field #view{height:auto}
+ #player #meter{padding:5px 6px}
+ #player:is(.challenge,.practice) #transport{padding:4px 6px}
+ .tallFocus #player .bar #fig{display:none}
+}
+@media(max-width:374px){
+ #mapTools #moveMap span,#player .bar #fig{display:none}
+ #mapTools{padding-inline:4px;gap:3px}
+ #mapTools button{padding-inline:5px}
+ #player .bar #try{padding-inline:7px}
+ #player #transport{gap:1px;padding-inline:4px}
+}
+html:is(.immersive,.tallFocus),:is(.immersive,.tallFocus) body{overflow:hidden;overscroll-behavior:none}
+:is(.immersive,.tallFocus) #player{position:fixed;inset:0;width:100%;height:100vh;height:100dvh;max-width:none;max-height:none;z-index:20;background:var(--paper);border:0;border-radius:0;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);isolation:isolate}
+.tallFocus #player{overflow:auto;overscroll-behavior:contain}
+.tallFocus #player .bar{position:sticky;top:0;z-index:2;background:var(--paper)}
+.tallFocus #player #transport{position:sticky;bottom:0;z-index:2}
+.tallFocus #player #menu{position:fixed;bottom:calc(56px + env(safe-area-inset-bottom));max-height:65dvh}
+.tallFocus #player:not(.active) .surface{min-height:42dvh}
+.tallFocus #player:not(.active) #end{position:fixed}
+.immersive #player{display:grid;grid-template-columns:minmax(0,1fr) 96px;grid-template-rows:minmax(0,1fr) auto auto;overflow:hidden}
+.immersive #player .stage{display:contents}
+.immersive #player #field,.immersive #player #landing{grid-area:1/1;min-height:0;min-width:0}
+.immersive #player:not(.lobby,.mission) #field{display:flex;flex-direction:column;background:radial-gradient(#dae3d650 1px,transparent 1.2px) 0 0/18px 18px,#fcfbf4}
+.immersive #player #field .surface{display:block;aspect-ratio:auto;min-height:0;max-height:none;min-width:0;flex:1 1 0%;width:100%;overflow:hidden}
+.immersive #player #field .surface #view{display:block;min-height:0;max-height:none;height:100%;width:100%;min-width:0}
+.immersive #player .bar{grid-area:1/2;display:flex;flex-direction:column;padding:5px 4px 6px;border-left:1px solid #d8e2d7;gap:4px;min-height:0;overflow:auto;justify-content:center;background:#edf3e8}
+.immersive #player .bar h2,.immersive #player:not(.bench) #workTray{display:none}
+.immersive #player .bar #try{display:flex;flex-direction:column;gap:3px;min-width:78px;padding:7px 5px;font-size:12px;line-height:1.2;flex-shrink:0;min-height:48px}
+.immersive #player .bar #fig{padding:3px 1px;font-size:12px}
+.immersive #player .bar #wide,.immersive #player .bar #browse{width:78px;min-height:42px;border:1px solid #c7d9c9;background:#fffef7}
+.immersive #player .mentor{grid-area:2/1/3/-1;gap:10px;min-height:0;padding:4px 12px;overflow:hidden}
+.immersive #player .mentor #portrait{width:clamp(47px,14dvh,70px);flex:none}
+.immersive #player .mentor #who{font-size:12px;gap:6px}
+.immersive #player #who small{font-size:10px;letter-spacing:.2px;padding-left:6px}
+.immersive #player .mentor .words #cc{margin-top:2px;min-height:0;max-height:3.93em;overflow:auto;overscroll-behavior:contain;line-height:1.31;font-size:clamp(14px,1.87vw,17px);text-wrap:pretty}
+.immersive #player #transport{grid-area:3/1/4/-1;display:flex;align-items:center;gap:clamp(3px,1vw,12px);padding:3px max(8px,1.5vw);min-height:48px}
+.immersive #player #transport .scrub{flex:1}
+.immersive #player #transport #listen{font-size:13px;gap:5px;margin-right:auto}
+.immersive #player #transport #voice{padding:5px 10px}
+.immersive #player #menu{right:max(10px,env(safe-area-inset-right));bottom:calc(51px + env(safe-area-inset-bottom));max-height:calc(100% - 58px - env(safe-area-inset-bottom) - env(safe-area-inset-top))}
+.immersive #player.quiet :is(.bar,#transport){display:none}
+.immersive #player.quiet #field{grid-column:1/-1}
+.immersive #player.bench:not(.folded){grid-template-columns:minmax(0,1fr) clamp(232px,34vw,340px)}
+.immersive #player.bench:not(.folded) .mentor{grid-column:1}
+.immersive #player.bench:not(.folded) .bar{position:relative;z-index:1;grid-area:1/2;align-self:start;height:48px;padding:3px 5px;flex-direction:row;justify-content:flex-end;border-bottom:1px solid #ccdccb;overflow:hidden}
+.immersive #player.bench:not(.folded) #fig{display:none}
+.immersive #player.bench:not(.folded) #try{flex:1;flex-direction:row;min-height:40px;gap:5px}
+.immersive #player.bench:not(.folded) .bar :is(#wide,#browse){width:44px}
+.immersive #player.bench #workTray{grid-area:1/2/3/3;margin-top:48px;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;background:#fafbf3;border-left:1px solid #cad8c7;padding-bottom:4px;scroll-padding:12px}
+.immersive #player.bench #workTray #tools{padding:4px 7px 8px;gap:6px}
+.immersive #player.bench #workTray #instruction{text-align:left;padding-inline:9px}
+.immersive #player.bench #workTray #compass{flex-wrap:wrap;align-items:start;margin:3px 7px 6px;padding:6px 7px}
+.immersive #player.bench #compass .reading{width:100%}
+.immersive #player.bench #workTray .coachMore{flex:1;min-height:40px}
+.immersive #player.bench #workTray #liveChecks{justify-content:flex-start;gap:4px 9px}
+.immersive #player.bench #mapTools{padding:3px 7px;gap:4px}
+.immersive #player:not(.bench) #meter:not([hidden]){padding:2px 6px}
+.immersive #player:is(.lobby,.mission) #landing{height:100%;aspect-ratio:auto;max-height:none;min-height:0;text-align:left;justify-content:flex-start;align-items:center;padding:0 4%}
+.immersive #player #landing .entryCopy{inset:0 54% 0 4%;align-items:flex-start;text-align:left}
+.immersive #player #landing .missionCopy{width:45%;text-align:left}
+.immersive #player #landing :is(.entryCopy,.missionCopy) h3{font-size:clamp(22px,7.6dvh,38px);line-height:1.12;margin:5px 0}
+.immersive #player #landing :is(.entryCopy,.missionCopy) p{font-size:13px;line-height:1.3;margin:4px 0 9px}
+.immersive #player #landing :is(.entryCopy,.missionCopy) button{min-height:42px;padding:7px 12px;font-size:13px}
+.immersive #player #end{justify-content:center;text-align:left;padding:0 max(5%,env(safe-area-inset-left))}
+.immersive #player #end .outText{width:48%}
+.immersive #player #end h2{font-size:clamp(27px,9.4dvh,49px);line-height:1.04;margin:6px 0}
+.immersive #player #end .nextLabel{margin-top:clamp(8px,4dvh,23px)}
+.immersive #player #end .outText p{font-size:14px;margin:7px 0 12px;line-height:1.35}
+.immersive #player #end .takeLead{font-size:14px;padding:10px 15px}
+.immersive #player #end .shotControls,.immersive #player #landing .shotControls{top:max(6px,env(safe-area-inset-top));right:max(8px,env(safe-area-inset-right))}
+@media(max-height:345px),(max-width:680px){
+ .immersive #player #landing :is(.entryCopy,.missionCopy) p{display:none}
+ .immersive #player .bar #fig{display:none}
+ .immersive #player.bench #mapTools #moveMap span{display:none}
+ .immersive #player.bench #mapTools{padding-inline:3px;gap:2px}
+ .immersive #player.bench #mapTools button{padding-inline:5px}
+ .immersive #player .mentor{padding:2px 8px;gap:5px}
+ .immersive #player .mentor .words #cc{font-size:13px}
+ .immersive #player .mentor #portrait{width:43px}
+ .immersive #player #transport{min-height:44px;gap:2px;padding:1px 5px}
+ .immersive #player #end .outText p{font-size:12px}
+}
+@media(max-width:595px){
+ .immersive #player.bench #mapTools #foldTray span{display:none}
+ .immersive #player #transport #listen{font-size:0;gap:0}
+}
+
+#quickGuide{display:none}
+#player #transport #voice{white-space:nowrap}
+#player #transport button{flex-shrink:0}
+.immersive #player.bench:not(.folded,.signed).challenge #quickGuide{
+ display:flex;border-color:#e3c17c;background:#ffeac0;color:#714610;gap:3px;white-space:nowrap;min-width:47px;line-height:1.2;font-size:13px;padding:5px 8px
+}
+.immersive #player.bench:not(.folded,.signed).challenge .bar #try{padding-inline:4px;min-width:0;gap:3px}
+.immersive #player.bench #quickGuide.guideOpen{box-shadow:inset 0 0 0 1px #927037}
+.immersive #player.bench #workTray .coachMore{display:none}
+.immersive #player.bench #transport #liveChecks{flex:1;justify-content:center;gap:2px 10px;line-height:1.3;font-size:12px;padding:0 3px;color:#ffe2a8}
+.immersive #player.bench #transport #liveChecks :is(.good,.good b){color:#a3edbd}
+.immersive #player.bench #tools .padTabs{position:sticky;top:0;z-index:2;box-shadow:0 -5px 0 #fafbf3}
+.immersive #player.bench.folded #meter,.immersive #player:not(.bench) #meter{display:none}
+.immersive #player.bench #workTray{scrollbar-gutter:stable}
+.immersive #player.bench #tools .padTabs button{padding:4px;min-width:0}
+.immersive #player.bench #workTray #tools .solid{min-height:44px}
+#mapTools button,#player .bar button{touch-action:manipulation}
+#mapTools #foldTray[aria-expanded=false] svg{transform:rotate(180deg)}
+@media(min-height:306px) and (min-width:605px){
+ .immersive #player.bench #field{display:grid;grid-template-columns:52px minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto auto}
+ .immersive #player.bench #field .surface{grid-area:1/2}
+ .immersive #player.bench #meter{grid-area:2/2;line-height:1.35;font-size:12px;padding:3px 5px}
+ .immersive #player.bench #mapTools{grid-area:1/1/-1/2;display:flex;flex-direction:column;justify-content:center;border-block:0;border-right:1px solid #d5e0d1;padding:3px;gap:3px}
+ .immersive #player.bench #mapTools button{flex:1;min-height:0;max-height:48px;width:100%;min-width:0;padding:2px 0}
+ .immersive #player.bench #mapTools button{flex-direction:column;gap:0}
+ .immersive #player.bench #mapTools :is(#foldTray,#moveMap) span{display:block;font:600 10px/1.3 dm,sans-serif;letter-spacing:0}
+ .immersive #player.bench #mapTools button svg{height:20px;width:20px}
+ .immersive #player.bench #mapTools #fitMap{font-size:11px}
+}
+@media(max-width:375px){
+ html:not(.immersive) #player #transport #voice{padding:4px 6px;gap:2px;font-size:12px}
+ html:not(.immersive) #player #transport #voice svg:first-child{display:none}
+ html:not(.immersive) #player:is(.lab,.challenge,.practice) #transport #listen{font-size:0;gap:0}
+}
+@media(max-width:720px){
+ .immersive #player.bench .bar #try svg{display:none}
+ .immersive #player.bench #workTray .reading{font-size:12px}
+ .immersive #player.bench #transport #liveChecks{gap:2px 7px;font-size:11px}
+}
+
+.immersive #player.bench.signed #field .surface,.immersive #player.bench.signed #field #meter{grid-column:1/-1}
+#player.bench #mapTools[hidden],#player #liveChecks[hidden]{display:none}
+.immersive #player #transport #liveChecks span{white-space:nowrap}
+.immersive #player #transport #liveChecks b{color:inherit}
+.immersive #player .mentor .words #cc{overflow-wrap:anywhere}
+@media(max-width:355px){
+ html:not(.immersive) #player .mentor #portrait{width:56px}
+ html:not(.immersive) #player #transport #voice svg{display:none}
+ html:not(.immersive) #player #transport #voice{min-width:39px;padding:4px}
+ html:not(.immersive) #player #mapTools #foldTray span{font-size:11px}
+}
+@media(max-height:305px){
+ .immersive #player .mentor .words #cc{max-height:2.62em}
+}
+
+#player.bench #tools[data-pad="0"] :is(.netInfo,.netlist),#player.bench #tools[data-pad="1"] .cellKeys{display:none}
+#player.bench #tools .cellKeys{display:grid;gap:5px;width:100%}
+#player.bench #tools .keyRow{display:grid;grid-template-columns:40px repeat(4,minmax(0,1fr));gap:4px;align-items:center}
+.keyRow .rowSize{font:600 12px mono;color:#526d62;text-align:center}
+#player.bench #tools .keyRow button{display:flex;gap:2px;flex-direction:column;min-width:0;min-height:49px;padding:2px 0;background:#fffef9;color:var(--pine);border:1px solid #b4c9bd}
+#player.bench #tools .keyRow button[aria-pressed=true]{background:#ffdf94;border-color:#aa7620;color:#553c0c;box-shadow:inset 0 0 0 1px #b58023}
+#player.bench #tools .keyRow button:disabled{background:#e5ebe3;opacity:1;color:#708077}
+.keyRow b{font-size:16px}
+.keyRow span{font:600 11px mono}
+.keyPrompt,.netInfo{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;font-size:13px;color:#794805;border-radius:7px;background:#fff1d5;padding:5px 7px}
+.netInfo{font:600 12px mono;width:100%;background:#f1f4e9;color:var(--pine)}
+#player.bench #tools .netlist{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;width:100%}
+#player.bench #tools .netlist button{padding:4px;min-width:0;gap:3px;font-size:12px;flex-wrap:wrap}
+.immersive #player.bench #tools .netlist{grid-template-columns:repeat(3,1fr)}
+.immersive #player.bench #tools .keyRow{grid-template-columns:36px repeat(4,minmax(0,1fr));gap:3px}
+.immersive #player.bench #tools .keyRow .rowSize{font-size:11px}
+.immersive #player.bench #tools .keyRow button{min-height:45px}

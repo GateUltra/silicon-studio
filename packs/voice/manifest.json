@@ -1,0 +1,12 @@
+{
+  "id": "voice",
+  "api": 1,
+  "version": "1.0.0",
+  "title": "Voice",
+  "zh": "配音",
+  "description": "五轨声部、专有名词读法和按镜头调整的节奏。",
+  "bytes": 1075,
+  "files": {
+    "palette.json": "82c4e290f39066bfc28e61acd83c76057db0de29fbceba79acc2b4eb7eaecd7e"
+  }
+}

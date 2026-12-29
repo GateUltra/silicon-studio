@@ -1,0 +1,14 @@
+{
+  "id": "themes",
+  "api": 1,
+  "version": "1.0.1",
+  "title": "Themes",
+  "zh": "视觉",
+  "description": "工坊、蓝图、夜航，三种配色。",
+  "bytes": 2372,
+  "files": {
+    "atelier.css": "3eb68a894cd516f1bf0e6d4c52cb1cf124d2c6f488501b71dbf6f562e8558726",
+    "blueprint.css": "47223f76ef52417bf2a635cd3fa760460d16ad36da2b051c5cb710bcbd78ad73",
+    "nocturne.css": "7ceb12c2bddf22954c4045fb215a090530ca641ff413fa3945576c9b3579b0b5"
+  }
+}

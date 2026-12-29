@@ -1,0 +1,64 @@
+[
+  {
+    "name": [
+      "Evan Lin",
+      "林工"
+    ],
+    "role": [
+      "Circuit designer",
+      "电路设计师"
+    ],
+    "field": [
+      "Model & prediction",
+      "建模与预测"
+    ],
+    "brief": [
+      "I turn the circuit into a model you can reason about on paper.",
+      "我负责把电路变成能在纸上推演的模型。"
+    ],
+    "history": [
+      "A fictional studio instructor. I label the objects, follow one change and show where every number came from.",
+      "工坊虚构导师。先给对象编号，再追踪一次改变，逐项说明读数从哪里来。"
+    ],
+    "years": "SILICON STUDIO",
+    "fictional": true,
+    "sources": [],
+    "mirror": [
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "name": [
+      "Ada Zhou",
+      "周工"
+    ],
+    "role": [
+      "Verification engineer",
+      "验证工程师"
+    ],
+    "field": [
+      "Limits & sign-off",
+      "约束与验收"
+    ],
+    "brief": [
+      "I test the edge cases and compare competing designs.",
+      "我负责检查边界情况，比较候选设计。"
+    ],
+    "history": [
+      "A fictional studio instructor. I keep the rejected trial alongside the final one, then test the limiting measurement again.",
+      "工坊虚构导师。把未通过的尝试与最终方案放在一起，复核限制设计的那项读数。"
+    ],
+    "years": "SILICON STUDIO",
+    "fictional": true,
+    "sources": [],
+    "mirror": [
+      false,
+      false,
+      false,
+      false
+    ]
+  }
+]
